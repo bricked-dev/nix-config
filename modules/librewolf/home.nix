@@ -17,13 +17,16 @@ in {
   config = mkIf cfg.enable {
     programs.librewolf = {
       policies."3rdparty".Extensions."addon@darkreader.org" = {
+        detectDarkTheme = false;
+        enableForProtectedPages = true;
+        previewNewDesign = true;
+
         theme = {
           darkSchemeBackgroundColor = colors.withHashtag.base00;
           darkSchemeTextColor = colors.withHashtag.base05;
           lightSchemeBackgroundColor = colors.withHashtag.base00;
           lightSchemeTextColor = colors.withHashtag.base05;
           selectionColor = colors.withHashtag.base0D;
-          previewNewDesign = true;
         };
       };
 
