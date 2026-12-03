@@ -464,6 +464,24 @@
         "type": "github"
       }
     },
+    "inshellah": {
+      "flake": false,
+      "locked": {
+        "dir": "nix",
+        "lastModified": 1795426402,
+        "narHash": "sha256-jbFVHGu/tAi0AArVSLh76hBamDOgLZ7RQQA6AG6xoeM=",
+        "owner": "manic-systems",
+        "repo": "inshellah",
+        "rev": "57f5f704ed74c015bf1de1aad362e4b2962a3145",
+        "type": "github"
+      },
+      "original": {
+        "dir": "nix",
+        "owner": "manic-systems",
+        "repo": "inshellah",
+        "type": "github"
+      }
+    },
     "lanzaboote": {
       "inputs": {
         "crane": "crane",
@@ -660,6 +678,7 @@
         "git-hooks": "git-hooks",
         "gremlin-shell": "gremlin-shell",
         "home-manager": "home-manager",
+        "inshellah": "inshellah",
         "lanzaboote": "lanzaboote",
         "mangowm": "mangowm",
         "nixos-hardware": "nixos-hardware",

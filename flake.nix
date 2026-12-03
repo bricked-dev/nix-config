@@ -266,6 +266,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    inshellah = {
+      url = "github:manic-systems/inshellah?dir=nix";
+      flake = false;
+    };
+
     lanzaboote = {
       url = "github:nix-community/lanzaboote/v1.2.0";
       inputs.nixpkgs.follows = "nixpkgs";
