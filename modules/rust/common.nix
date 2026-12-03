@@ -5,10 +5,10 @@
   pkgs,
   ...
 }: let
-  inherit (builtins) replaceString;
   inherit (lib) types;
   inherit (lib.modules) mkIf;
   inherit (lib.options) literalExpression mkEnableOption mkOption;
+  inherit (lib.strings) replaceString;
   inherit (pkgs.stdenv.hostPlatform) system;
 
   rustPkgs = inputs.rust-overlay.packages.${system};
@@ -23,8 +23,8 @@ in {
       description = "The Rust toolchain to use.";
       type = types.nullOr types.package;
 
-      default = rustPkgs.rust.override {
-        extensions = ["rust-analyzer"];
+      default = rustPkgs.rust-nightly.override {
+        extensions = ["rust-analyzer" "rust-src"];
       };
 
       defaultText = literalExpression ''

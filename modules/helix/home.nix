@@ -50,7 +50,8 @@ in {
 
           # Rust language server
           rust-analyzer = {
-            command = "rust-analyzer";
+            command = "${config.programs.rust.package}/bin/rust-analyzer";
+
             # Rust linter
             config.check.command = "clippy";
           };
@@ -94,6 +95,7 @@ in {
           # Zig language server
           zls = {
             command = "${pkgs.zls}/bin/zls";
+
             # Zig linter
             config.check.command = "${pkgs.zig-zlint}/bin/zlint";
           };
