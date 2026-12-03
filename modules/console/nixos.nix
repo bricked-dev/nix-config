@@ -33,6 +33,7 @@ in {
 
     environment.systemPackages = [
       diskoPkgs.disko
+      selfPkgs.inshellah
       pkgs.alejandra
       pkgs.bacon
       pkgs.cargo-flamegraph

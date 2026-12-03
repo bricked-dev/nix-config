@@ -24,7 +24,6 @@ in {
   };
 
   config = mkIf cfg.enable {
-    programs.carapace.enable = true;
     programs.difftastic.enable = true;
     programs.direnv.enable = true;
     programs.git.enable = true;
