@@ -1,8 +1,10 @@
 {
   config,
   lib,
+  pkgs,
   ...
 }: let
+  inherit (lib.meta) getExe;
   inherit (lib.modules) mkIf;
   inherit (lib.options) mkEnableOption;
 
@@ -14,6 +16,18 @@ in {
 
   config = mkIf cfg.enable {
     programs.steam.enable = true;
-    programs.gamemode.enable = true;
+
+    programs.gamemode = {
+      enable = true;
+
+      settings = {
+        general.renice = 10;
+
+        custom = {
+          start = "${getExe pkgs.libnotify} \"GameMode started\"";
+          end = "${getExe pkgs.libnotify} \"GameMode ended\"";
+        };
+      };
+    };
   };
 }
