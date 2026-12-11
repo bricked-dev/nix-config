@@ -44,6 +44,7 @@ in {
     environment.systemPackages = [
       pkgs.bitwarden-desktop
       pkgs.fractal
+      pkgs.imhex
       pkgs.tuba
       pkgs.vesktop
       pkgs.wl-clipboard-rs

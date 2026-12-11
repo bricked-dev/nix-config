@@ -2,6 +2,7 @@
   config,
   inputs,
   lib,
+  pkgs,
   self,
   ...
 }: let
@@ -33,5 +34,10 @@ in {
     programs.ghostty.enable = true;
     programs.librewolf.enable = true;
     programs.proton-vpn.enable = true;
+
+    programs.chromium = {
+      enable = true;
+      package = pkgs.ungoogled-chromium;
+    };
   };
 }
