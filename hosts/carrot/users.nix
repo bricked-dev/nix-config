@@ -15,7 +15,7 @@
     gaming = {
       isNormalUser = true;
       description = "Gaming";
-      extraGroups = ["networkmanager" "wheel"];
+      extraGroups = ["gamemode" "networkmanager" "wheel"];
     };
   };
 }
