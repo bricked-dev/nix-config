@@ -10,6 +10,7 @@
     self.nixosModules.broccoli-hardware
     self.nixosModules.console
     self.nixosModules.desktop
+    self.nixosModules.gaming
     self.nixosModules.stylix
     self.nixosModules.system
     self.usersConfigurations.broccoli
@@ -17,10 +18,12 @@
 
   profiles.console.enable = true;
   profiles.desktop.enable = true;
+  profiles.gaming.enable = true;
   profiles.system.enable = true;
   stylix.enable = true;
 
   networking.hostName = "broccoli";
+  nixpkgs.config.allowUnfree = true;
   services.xserver.xkb.layout = "us";
 
   environment.systemPackages = [pkgs.geteduroam];
