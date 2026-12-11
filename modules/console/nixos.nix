@@ -15,9 +15,7 @@
 
   cfg = config.profiles.console;
 in {
-  imports = [
-    self.nixosModules.rust
-  ];
+  imports = [self.nixosModules.rust];
 
   options.profiles.console = {
     enable = mkEnableOption "the console profile";
@@ -36,13 +34,17 @@ in {
       selfPkgs.inshellah
       pkgs.alejandra
       pkgs.bacon
+      pkgs.cargo-edit
       pkgs.cargo-flamegraph
+      pkgs.gcc
       pkgs.git
-      pkgs.home-manager
       pkgs.home-manager
       pkgs.nix-melt
       pkgs.nurl
+      pkgs.pigz
+      pkgs.python3
       pkgs.ripgrep
+      pkgs.uv
     ];
   };
 }
