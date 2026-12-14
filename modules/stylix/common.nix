@@ -11,6 +11,7 @@ in {
   config = mkIf cfg.enable {
     stylix = {
       base16Scheme = ./coal.yaml;
+      enableReleaseChecks = false;
       polarity = "dark";
 
       fonts = rec {

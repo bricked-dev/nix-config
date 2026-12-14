@@ -16,7 +16,7 @@ in {
     programs.home-manager.enable = true;
 
     home = {
-      stateVersion = "26.11";
+      stateVersion = "27.05";
       homeDirectory = mkDefault "/home/${config.home.username}";
     };
   };

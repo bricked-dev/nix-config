@@ -27,7 +27,7 @@ in {
     # System
     environment.etc."nixos".source = self.outPath;
     home-manager.backupFileExtension = "backup";
-    system.stateVersion = mkDefault "26.11";
+    system.stateVersion = mkDefault "27.05";
     time.timeZone = mkDefault "Europe/Berlin";
 
     # Image
