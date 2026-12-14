@@ -11,6 +11,7 @@
 in {
   imports = [
     self.homeModules.difftastic
+    self.homeModules.flake-edit
     self.homeModules.git
     self.homeModules.helix
     self.homeModules.mergiraf
@@ -26,6 +27,7 @@ in {
   config = mkIf cfg.enable {
     programs.difftastic.enable = true;
     programs.direnv.enable = true;
+    programs.flake-edit.enable = true;
     programs.git.enable = true;
     programs.gpg.enable = true;
     programs.mergiraf.enable = true;

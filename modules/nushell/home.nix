@@ -28,13 +28,19 @@ in {
 
           # Nix
           nb = "nix build";
-          nfs = "nix flake show";
-          nfu = "nix flake update";
           nl = "nix-locate";
           nm = "nix-melt";
           nr = "nix run";
           nrp = "nix repl .";
           ns = "nix shell";
+
+          # Flake
+          nfa = "flake-edit add";
+          nfc = "flake-edit change";
+          nff = "flake-edit follow";
+          nfr = "flake-edit remove";
+          nfs = "nix flake show";
+          nfu = "nix flake update";
 
           # NixOS
           nos = "nh os switch .";

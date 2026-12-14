@@ -40,7 +40,6 @@ in {
       pkgs.git
       pkgs.home-manager
       pkgs.nh
-      pkgs.nix-melt
       pkgs.nurl
       pkgs.pigz
       pkgs.python3
