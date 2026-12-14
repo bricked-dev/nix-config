@@ -25,6 +25,7 @@ in {
         abbreviations = {
           # Unix
           cpr = "cp --recursive";
+          rmr = "rm --recursive";
 
           # Nix
           nb = "nix build";

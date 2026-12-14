@@ -15,7 +15,10 @@
 
   cfg = config.profiles.console;
 in {
-  imports = [self.nixosModules.rust];
+  imports = [
+    self.nixosModules.cade
+    self.nixosModules.rust
+  ];
 
   options.profiles.console = {
     enable = mkEnableOption "the console profile";
@@ -27,6 +30,7 @@ in {
     users.defaultUserShell = selfPkgs.nushell-login;
 
     # Programs
+    programs.cade.enable = true;
     programs.rust.enable = true;
 
     environment.systemPackages = [

@@ -26,7 +26,6 @@ in {
 
   config = mkIf cfg.enable {
     programs.difftastic.enable = true;
-    programs.direnv.enable = true;
     programs.flake-edit.enable = true;
     programs.git.enable = true;
     programs.gpg.enable = true;
