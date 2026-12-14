@@ -37,15 +37,13 @@ in {
           ns = "nix shell";
 
           # NixOS
-          nrs = "nixos-rebuild switch --sudo --flake .";
-          nrsh = "nixos-rebuild switch --sudo --flake .#(hostname)-homes";
-          nrt = "nixos-rebuild test --sudo --flake .";
-          nri = "nixos-rebuild build-image --image-variant iso-installer --flake .#installer-homes";
+          nos = "nh os switch .";
+          nosh = "nh os switch .#(hostname)-homes";
+          noi = "nh os build-image --image-variant iso-installer .#installer-homes";
 
           # Home Manager
-          hmn = "home-manager news --flake .";
-          hms = "home-manager switch -b backup --flake .";
-          hmsn = "home-manager switch -b backup --flake /etc/nixos";
+          hms = "nh home switch --backup-extension backup .";
+          hmsn = "nh home switch --backup-extension backup /etc/nixos";
 
           # Git
           ga = "git add";
