@@ -458,11 +458,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797267861,
-        "narHash": "sha256-sfn74cCspQRw/IiCMV4opUAJvr/PxpBM3qd1P5f86EU=",
+        "lastModified": 1797279005,
+        "narHash": "sha256-law4RaCLLFQeFs/WNOFH8F5MwB/d4uYY5Faaju5pSQ4=",
         "ref": "refs/heads/main",
-        "rev": "d8b1685f5ab4256315c7785ce186ae3a19300f0f",
-        "revCount": 64,
+        "rev": "35d86810fca5df4016915482779ae94641dc8e4d",
+        "revCount": 66,
         "submodules": true,
         "type": "git",
         "url": "https://codeberg.org/bricked/gremlin-shell"
