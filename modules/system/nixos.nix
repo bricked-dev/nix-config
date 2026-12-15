@@ -32,12 +32,8 @@ in {
 
     # Image
     image.modules.iso-installer = {
+      boot.silent = false;
       isoImage.squashfsCompression = "zstd -Xcompression-level 6";
-
-      boot = {
-        silent = false;
-        supportedFilesystems.zfs = false;
-      };
     };
 
     # Nix
@@ -51,6 +47,7 @@ in {
       kernelPackages = mkDefault pkgs.linuxPackages_latest;
       lanzaboote.enable = mkDefault true;
       loader.efi.canTouchEfiVariables = mkDefault true;
+      supportedFilesystems.zfs = false;
     };
   };
 }

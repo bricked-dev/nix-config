@@ -1,11 +1,10 @@
 name: "Deploy documentation"
 
-on:
-  push:
+on: push
 
 concurrency:
   cancel-in-progress: true
-  group: pages
+  group: doc
 
 env:
   EXTRA_NIX_CONFIG: |
@@ -15,7 +14,7 @@ env:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
 
     steps:
       - name: Clone repository
@@ -26,6 +25,11 @@ jobs:
         uses: cachix/install-nix-action@v31
         with:
           extra_nix_config: "${{ env.EXTRA_NIX_CONFIG }}"
+      - name: Set up Cachix
+        uses: cachix/cachix-action@v15
+        with:
+          name: bricked
+          authToken: "${{ secrets.CACHIX_AUTH_TOKEN }}"
       - name: Build documentation
         run: nix build .#nix-config-doc
       - name: Upload documentation
@@ -35,7 +39,7 @@ jobs:
 
   deploy:
     needs: build
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
 
     permissions:
       id-token: write

@@ -27,4 +27,6 @@
   services.xserver.xkb.layout = "us";
 
   environment.systemPackages = [pkgs.geteduroam];
+
+  boot.binfmt.emulatedSystems = ["aarch64-linux"];
 }

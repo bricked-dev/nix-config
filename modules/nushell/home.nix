@@ -28,12 +28,11 @@ in {
           rmr = "rm --recursive";
 
           # Nix
-          nb = "nix build";
+          nb = "rom build";
           nl = "nix-locate";
-          nm = "nix-melt";
-          nr = "nix run";
-          nrp = "nix repl .";
-          ns = "nix shell";
+          nr = "rom run";
+          nrp = "rom repl .";
+          ns = "rom shell";
 
           # Flake
           nfa = "flake-edit add";
@@ -44,11 +43,13 @@ in {
           nfu = "nix flake update";
 
           # NixOS
+          noi = "nh os build-image --image-variant iso-installer .#installer-homes";
           nos = "nh os switch .";
           nosh = "nh os switch .#(hostname)-homes";
-          noi = "nh os build-image --image-variant iso-installer .#installer-homes";
+          norp = "nh os repl .";
 
           # Home Manager
+          hmr = "nh home repl .";
           hms = "nh home switch --backup-extension backup .";
           hmsn = "nh home switch --backup-extension backup /etc/nixos";
 

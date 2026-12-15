@@ -16,6 +16,7 @@ in {
 
   config = mkIf cfg.enable {
     programs.steam.enable = true;
+    environment.systemPackages = [pkgs.eden pkgs.retroarch-full];
 
     programs.gamemode = {
       enable = true;
