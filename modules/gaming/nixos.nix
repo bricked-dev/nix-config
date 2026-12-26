@@ -29,5 +29,13 @@ in {
         };
       };
     };
+
+    environment.systemPackages = [
+      pkgs.azahar
+      pkgs.cemu
+      pkgs.dolphin-emu
+      pkgs.eden
+      pkgs.retroarch-full
+    ];
   };
 }
