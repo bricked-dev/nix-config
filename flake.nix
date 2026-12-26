@@ -183,7 +183,6 @@
           projectRootFile = "flake.nix";
 
           programs = {
-            actionlint.enable = true;
             alejandra.enable = true;
             prettier.enable = true;
             rustfmt.enable = true;
