@@ -48,6 +48,7 @@ in {
       pkgs.pigz
       pkgs.python3
       pkgs.ripgrep
+      pkgs.rom
       pkgs.uv
     ];
   };
