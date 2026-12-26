@@ -1,11 +1,10 @@
 name: "Deploy documentation"
 
-on:
-  push:
+on: push
 
 concurrency:
   cancel-in-progress: true
-  group: pages
+  group: doc
 
 env:
   EXTRA_NIX_CONFIG: |
@@ -15,7 +14,7 @@ env:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
 
     steps:
       - name: Clone repository
@@ -35,7 +34,7 @@ jobs:
 
   deploy:
     needs: build
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
 
     permissions:
       id-token: write
