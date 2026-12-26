@@ -207,7 +207,6 @@
   };
 
   inputs = {
-    flake-compat.url = "github:edolstra/flake-compat";
     nixpkgs.url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz";
     systems.url = "github:nix-systems/default-linux";
 
@@ -251,7 +250,6 @@
 
     git-hooks = {
       url = "github:cachix/git-hooks.nix";
-      inputs.flake-compat.follows = "flake-compat";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
