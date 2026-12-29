@@ -38,17 +38,23 @@ in {
           nfa = "flake-edit add";
           nfc = "flake-edit change";
           nff = "flake-edit follow";
+          nfi = "nix flake init";
+          nfl = "nix flake lock";
+          nfm = "nix flake metadata";
           nfr = "flake-edit remove";
           nfs = "nix flake show";
           nfu = "nix flake update";
 
           # NixOS
+          nob = "nh os build .";
+          nobh = "nh os build .#(hostname)-homes";
           noi = "nh os build-image --image-variant iso-installer .#installer-homes";
           nos = "nh os switch .";
           nosh = "nh os switch .#(hostname)-homes";
-          norp = "nh os repl .";
+          nor = "nh os repl .";
 
           # Home Manager
+          hmb = "nh home build .";
           hmr = "nh home repl .";
           hms = "nh home switch --backup-extension backup .";
           hmsn = "nh home switch --backup-extension backup /etc/nixos";
@@ -87,10 +93,13 @@ in {
           grbc = "git rebase --continue";
           grbi = "git rebase --interactive";
           grbir = "git rebase --interactive --root";
+          grm = "git rm";
           grs = "git restore";
           grsa = "git restore all";
           gs = "git switch";
           gsc = "git switch --create";
+          gst = "git stash";
+          gsta = "git switch apply";
         };
       };
     };
