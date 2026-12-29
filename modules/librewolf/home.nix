@@ -40,6 +40,31 @@ in {
             extensions.bitwarden
             extensionsDeclarative.darkreader-declarative
           ];
+
+          settings."uBlock0@raymondhill.net".settings.selectedFilterLists = [
+            "user-filters"
+            "ublock-filters"
+            "ublock-badware"
+            "ublock-privacy"
+            "ublock-quick-fixes"
+            "ublock-unbreak"
+            "easylist"
+            "easyprivacy"
+            "LegitimateURLShortener"
+            "adguard-spyware-url"
+            "urlhaus-1"
+            "curben-phishing"
+            "plowe-0"
+            "fanboy-cookiemonster"
+            "ublock-cookies-easylist"
+            "fanboy-ai-suggestions"
+            "easylist-chat"
+            "easylist-newsletters"
+            "easylist-notifications"
+            "easylist-annoyances"
+            "ublock-annoyances"
+            "DEU-0"
+          ];
         };
 
         search = {
