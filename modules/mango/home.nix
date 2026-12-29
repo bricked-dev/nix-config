@@ -58,6 +58,12 @@ in {
         tag_rule = eachTag (tag: _: "id:${tag},layout_name:fair");
         tag_num = 10;
 
+        # Windows
+        window_rule = [
+          "app_id:Emulator,is_floating:1"
+          "app_id:proton.vpn.app.gtk,tags:0,is_open_silent:1"
+        ];
+
         # Animations
         animation_duration = {
           move = 300;
@@ -139,6 +145,8 @@ in {
           # Tags
           ++ [
             "super,o,togglejump"
+            "super+shift,p,tag_special_tag"
+            "super,p,toggle_special_tag"
           ]
           ++ eachTag (tag: key: "super+shift,${key},tag,${tag}")
           ++ eachTag (tag: key: "super,${key},view,${tag}")
