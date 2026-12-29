@@ -3,7 +3,7 @@
     bricked = {
       isNormalUser = true;
       description = "Bricked";
-      extraGroups = ["networkmanager" "wheel"];
+      extraGroups = ["networkmanager" "wheel" "kvm"];
     };
 
     personal = {
